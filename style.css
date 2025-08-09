@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.first {
+    font-family: "Montserrat", sans-serif;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.568), rgba(0, 0, 0, 0.555)), url(./1.webp);
+    background-size: cover;
+}
+
+nav {
+    width: 100%;
+    margin: auto;
+    padding: 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+}
+
+.logo {
+    width: 120px;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 35px
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.content {
+    width: 100%;
+    position: absolute;
+    top: 45%;
+    text-align: center;
+    color: white;
+}
+
+.content h1 {
+    font-size: 60px;
+}
+
+.content p {
+    margin: 20px auto;
+    font-weight: bold;
+    line-height: 25px;
+}
+
+.first button {
+    width: 200px;
+    padding: 15px 10px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid orange;
+}
+
+.first button:hover {
+    background-color: orange;
+    transition: all .5s;
+}
+
+.second {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.521), rgba(0, 0, 0, 0.452)), url(./2.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.second .card-bir {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.205), rgba(0, 0, 0, 0.212)), url(./Zonda\ Cinque-1.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.second .card-ikki {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.205), rgba(0, 0, 0, 0.212)), url(./pagani\ utopia.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.second .card-uch {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.205), rgba(0, 0, 0, 0.212)), url(./pagani\ huayra.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.second .card-tort {
+    width: 300px;
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.205), rgba(0, 0, 0, 0.212)), url(./pagani\ zonda.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.second .card .card-main {
+    width: 100%;
+    height: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.second .card .card-main h1 {
+    color: white;
+    position: relative;
+    top: 25px;
+}
+
+.second .card .card-main p {
+    color: white;
+    position: relative;
+    text-align: center;
+    top: 25px;
+    display: none;
+}
+
+.card:hover .card-main h1 {
+    display: none;
+}
+
+.card:hover .card-main p {
+    display: block;
+}
+
+.card-bir:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.514), rgba(0, 0, 0, 0.534)), url(./Zonda\ Cinque-2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.card-ikki:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.534)), url(./pagani\ utopia-2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.card-uch:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.534)), url(./3.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.card-tort:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.534)), url(./4.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.card-footer {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-footer button {
+    margin: 0px 15px;
+    width: 250px;
+    padding: 10px 0px;
+    background-color: transparent;
+    color: aliceblue;
+    border: 1px solid red;
+    border-radius: 25px;
+}
+
+.card-footer button:first-child:hover {
+    border-top-left-radius: 0px;
+    transition: all 0.5s;
+    background-color: red;
+}
+
+.card-footer button:last-child:hover {
+    border-top-right-radius: 0px;
+    transition: all 0.5s;
+    background-color: red;
+}
+
+.thrid {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.534)), url(./pagani\ section-3.jpg);
+
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 1200px;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    backdrop-filter: blur(7px) saturate(165%);
+    -webkit-backdrop-filter: blur(7px) saturate(165%);
+    background-color: rgba(240, 240, 240, 0.27);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.container div {
+    width: 50%;
+    height: 100%;
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.right-side h1{
+   font-size: 28px;
+   position: relative;
+   top: -30px;
+}
+.right-side p{
+   font-size: 20px;
+   line-height: 1.5;
+}
+.right-side button{
+  width: 200px;
+  height: 50px;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  background-color: orangered;
+  border: none;
+  position: relative;
+  top: 35px;
+}
+.right-side button:hover{
+    opacity: 0.8;
+    transition: all 0.1s;
+    cursor: pointer;
+}
+/* .songi {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.473), rgba(0, 0, 0, 0.534)), url(./);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+  .contact-section {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.685), rgba(0, 0, 0, 0.664)), url(./tamom.webp);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.contact-container {
+    max-width: 1100px;
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    gap: 30px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.contact-left, .contact-right {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #fff;
+}
+
+.contact-item small {
+    font-size: 12px;
+    color: #bbb;
+}
+
+.contact-item p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-right h2 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.contact-right p {
+    color: #ddd;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.social-btn:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width:480px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: linear-gradient(rgba(0, 0, 0, 0.521), rgba(0, 0, 0, 0.452)), url(./2.jpg);
+        background-size: cover;
+    }
+
+    .second {
+        background: none;
+        flex-wrap: wrap;
+        display: flex;
+    }
+
+    .second .card {
+        transform: scale(0.8);
+    }
+
+    ul {
+        gap: 12px;
+    }
+
+    ul li a {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .content {
+        top: 260px;
+    }
+
+    .content h1 {
+        font-size: 40px;
+    }
+}
